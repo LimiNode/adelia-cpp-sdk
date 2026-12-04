@@ -1,0 +1,910 @@
+{
+    "schema_version":  1,
+    "manifest_path":  "adelia-sdk-provenance.json",
+    "source_commit":  "8ba2f57380dd71e4b646a1f63a438872dcba40ba",
+    "source_tree":  "381a0af48d7d1f79d54759f925af33e29fd0a78d",
+    "profile_id":  "adelia-public-sdk-coding-agent-v1",
+    "profile_sha256":  "dfbb622052cc50a88d606633b59e0a72e10d15c6c04c6acb4123a8403d1ef800",
+    "exporter_sha256":  "3154eceaa0f9913effb5055a6abd7c7ffdf7381d8fa5eaef3ef7491ca5a54a20",
+    "exporter_revision":  "397a012376ab3b04eee096e9417f0de7aa500ef4",
+    "exporter_git_blob":  "b422b2115f3dd1764b39f6e3f9f26ab8be756695",
+    "file_count":  179,
+    "tree_digest":  "46a52e0d9c8c4fe1a31728ef7194f47ed3755f54e4f55745edaa87a662b78f0f",
+    "files":  [
+                  {
+                      "path":  ".github/workflows/ci.yml",
+                      "sha256":  "d9be9d5df0fcab0d1ab374c57d4f0b7a358bed12087ec2539c02c98d077f6a74",
+                      "bytes":  653
+                  },
+                  {
+                      "path":  "CMakeLists.txt",
+                      "sha256":  "2448951a5bdc17ef9ab227661270200c6ecf786a55ec4e3741140b10b2f9fb3c",
+                      "bytes":  38043
+                  },
+                  {
+                      "path":  "LICENSE",
+                      "sha256":  "4af5b69e2802c3f5eafb544c0e671b00dd53a4a79e81403c89c1c51fa690b7d6",
+                      "bytes":  1065
+                  },
+                  {
+                      "path":  "README-RU.md",
+                      "sha256":  "4b11a074e57f8ec52bbfa03c20cecf1fb1bfbcf3cf0373447ceb19f8b62c707f",
+                      "bytes":  90708
+                  },
+                  {
+                      "path":  "README.md",
+                      "sha256":  "abf67c8f782c0e38f7007e7dd9da85d105fa3ac8abb362a1e71963f9e133af54",
+                      "bytes":  55646
+                  },
+                  {
+                      "path":  "THIRD_PARTY_NOTICES.md",
+                      "sha256":  "795b830fcf9cd22a4396d7bccecbbfb602fb264d56a3b2e087d50e4efe2b25c2",
+                      "bytes":  283
+                  },
+                  {
+                      "path":  "cmake/AdeliaDependencies.cmake",
+                      "sha256":  "d79c7098a591bb52d88709b0d45924c9beae9085a4a9141d0032302fd2c345dc",
+                      "bytes":  1030
+                  },
+                  {
+                      "path":  "cmake/AdeliaOptions.cmake",
+                      "sha256":  "dd800bc44f0f29b0ac380588e00ea9981795a321e721030160ce8ba08cc95eee",
+                      "bytes":  881
+                  },
+                  {
+                      "path":  "cmake/AdeliaPublicSdkTests.cmake",
+                      "sha256":  "91e8760e3fa6df6fd770d22ffbd62b6508b51b06011ce2413d8d13688d603d28",
+                      "bytes":  4196
+                  },
+                  {
+                      "path":  "cmake/AdeliaSanitizers.cmake",
+                      "sha256":  "ccf5d2afcb213ec90789e24b0267452f298ca811b97228c42ea2a581b133eb05",
+                      "bytes":  1377
+                  },
+                  {
+                      "path":  "cmake/AdeliaWarnings.cmake",
+                      "sha256":  "d2ea087456a84e338afb76ada88d83e02bd84b2e5d72f2e50a50ef875010a40e",
+                      "bytes":  515
+                  },
+                  {
+                      "path":  "cmake/adeliaConfig.cmake.in",
+                      "sha256":  "0ac83124911ccf552f73e594cdfc6ded0a7ee7a24abece8a8c41a3d43009de11",
+                      "bytes":  166
+                  },
+                  {
+                      "path":  "docs/BETA1_DX_LIMITATIONS.md",
+                      "sha256":  "996d699203b7c02c35e9fe9d0862e3a64f023e40b884bdb40c70f25bd14df546",
+                      "bytes":  6077
+                  },
+                  {
+                      "path":  "docs/BOUNDED_WORKFLOW_SESSION.md",
+                      "sha256":  "e0c3c6cd7b2ba1ecc6c4917a2b7369af5fedd3e9cf9c2dfa1ceef4dcf49cdd9c",
+                      "bytes":  733
+                  },
+                  {
+                      "path":  "docs/IMPLEMENTATION_STATUS.md",
+                      "sha256":  "8c4673f19916129e82888bf8250e9b6755ed16e2de8d9b23aa4b021d8ec48950",
+                      "bytes":  14950
+                  },
+                  {
+                      "path":  "docs/INDEX-RU.md",
+                      "sha256":  "cd7a65dac12cfbd0f018eb951221c7d8759b3e3ee65a109929f59d2987ccc4de",
+                      "bytes":  5412
+                  },
+                  {
+                      "path":  "docs/INDEX.md",
+                      "sha256":  "707fdc633efceb1d7e6a890a3081bff4d90c40afece79acf68373605c7db75b6",
+                      "bytes":  2980
+                  },
+                  {
+                      "path":  "docs/INTRODUCTION-RU.md",
+                      "sha256":  "473e79902d97f4788c13a2e12f1cd4ceb8aa2fa87aa4e7a5901440cf1f7d94aa",
+                      "bytes":  48771
+                  },
+                  {
+                      "path":  "docs/INTRODUCTION.md",
+                      "sha256":  "2982bc118c1555e6b64331f21df222e9febaace2caedd692c1d4ae01e1e6e625",
+                      "bytes":  30153
+                  },
+                  {
+                      "path":  "docs/OBSERVABILITY.md",
+                      "sha256":  "0c0201e0562f6a2e081e4dede4608b33921ba2a85d7581cf7f10d86aeffaac1b",
+                      "bytes":  3983
+                  },
+                  {
+                      "path":  "docs/PROVIDER_ATTEMPT.md",
+                      "sha256":  "0a87b3c882e15da343a062ee311d7b43862d38eeccd30f7de70372481e7c5c50",
+                      "bytes":  1358
+                  },
+                  {
+                      "path":  "docs/QUICKSTART-RU.md",
+                      "sha256":  "2cb6e8b240f6199985ab694e85d6aa2daca2a674975985a6ea45de385ed601a5",
+                      "bytes":  6854
+                  },
+                  {
+                      "path":  "docs/QUICKSTART.md",
+                      "sha256":  "ff2ded2505adfdccf8d095a8bc315cf3dbbf09bc3e957384953b441176f59915",
+                      "bytes":  4881
+                  },
+                  {
+                      "path":  "docs/STARTER_COMPONENTS.md",
+                      "sha256":  "030b38c75c2b5266aceaecfcdcd9550dcb2508bdd6eba0f86259eeaf14f7c448",
+                      "bytes":  7061
+                  },
+                  {
+                      "path":  "docs/guides/en/01-introduction.md",
+                      "sha256":  "01d084435eb70795f1c44648a7139982d25e70f5194caa531b89ba2c52655f72",
+                      "bytes":  6550
+                  },
+                  {
+                      "path":  "docs/guides/en/02-first-graph.md",
+                      "sha256":  "b7ff17459ce76026d818712d7bc6773979a492ad29e658af742ab6e951e47db1",
+                      "bytes":  8161
+                  },
+                  {
+                      "path":  "docs/guides/en/03-ports-and-payload.md",
+                      "sha256":  "157216ae1f30c81cda5b0fee6e23eeef6dc7e795059d8c838a864ea094e51fe1",
+                      "bytes":  10757
+                  },
+                  {
+                      "path":  "docs/guides/en/04-time-and-sensors.md",
+                      "sha256":  "a537c5ec69ed4d40f914d1d24507c8066f21ca814aa28fc5934c811f6507a1b6",
+                      "bytes":  4798
+                  },
+                  {
+                      "path":  "docs/guides/en/05-workflows.md",
+                      "sha256":  "e95dbd7b4a768f907e7c01a262d5b1823276ce58c7d7960bbd988129b6f30f47",
+                      "bytes":  14541
+                  },
+                  {
+                      "path":  "docs/guides/en/06-host-and-providers.md",
+                      "sha256":  "13963cc3eae97bf66bcabe8f211918cf8c4c58749dae6b42cfca53ff91e3622f",
+                      "bytes":  9727
+                  },
+                  {
+                      "path":  "docs/guides/en/07-replay-and-storage.md",
+                      "sha256":  "7a5c60ef6a1c961fb7d1eae6fba561364973cc13e2e65284be285894afae9ee6",
+                      "bytes":  8374
+                  },
+                  {
+                      "path":  "docs/guides/en/08-agents-and-authority.md",
+                      "sha256":  "6fd4e7416d37b06b7ddbb433fc2323065a1321565568151ef2fcf3f64357d84c",
+                      "bytes":  15253
+                  },
+                  {
+                      "path":  "docs/guides/en/09-api-reference.md",
+                      "sha256":  "523c8c77b218b982b3262899c48561610c96884c1b077b85ab577a3208c9cdd6",
+                      "bytes":  24625
+                  },
+                  {
+                      "path":  "docs/guides/en/README.md",
+                      "sha256":  "4478cfc69258b6fae1a932645ae57da250ff3f55d1178ebe966b700200bd250b",
+                      "bytes":  2559
+                  },
+                  {
+                      "path":  "docs/guides/ru/01-introduction.md",
+                      "sha256":  "91a0a5551ee2d7cc9c7522d503f39efb4f043de7d32cc66a9fddf639032ab413",
+                      "bytes":  10924
+                  },
+                  {
+                      "path":  "docs/guides/ru/02-first-graph.md",
+                      "sha256":  "401ed03997d9d5376e6fa67139569acf7368b0b3d09256bab5c8474d14dde44e",
+                      "bytes":  11614
+                  },
+                  {
+                      "path":  "docs/guides/ru/03-ports-and-payload.md",
+                      "sha256":  "0e530b90e3ff3096339880ec3271c6ca01246ccb640f4ff0ae77654bfb6838eb",
+                      "bytes":  13138
+                  },
+                  {
+                      "path":  "docs/guides/ru/04-time-and-sensors.md",
+                      "sha256":  "cfd1f76ff4518d18af5651bc4f5d1647b1df3ef6a6c8959ee624ad158e8a2c03",
+                      "bytes":  8723
+                  },
+                  {
+                      "path":  "docs/guides/ru/05-workflows.md",
+                      "sha256":  "24326b61ad392ca20e3f3ea8e253f57e96d020797bc29c31f1b64e7fc6bc2c9e",
+                      "bytes":  17529
+                  },
+                  {
+                      "path":  "docs/guides/ru/06-host-and-providers.md",
+                      "sha256":  "0d2aab9f076691cf8fff95f4221b088a9797ba08e678104c60a91f9c21c2fb48",
+                      "bytes":  16618
+                  },
+                  {
+                      "path":  "docs/guides/ru/07-replay-and-storage.md",
+                      "sha256":  "f535168e932afdb95e542b2c399755cacca733e083fcb40a5656c6f881207bae",
+                      "bytes":  15872
+                  },
+                  {
+                      "path":  "docs/guides/ru/08-agents-and-authority.md",
+                      "sha256":  "6b125f95213b008f49bdb1e2970cb4039fb3c9377fc2c2e916ef4fd46b36ed19",
+                      "bytes":  19963
+                  },
+                  {
+                      "path":  "docs/guides/ru/09-api-reference.md",
+                      "sha256":  "e8be2d3245ddd7833d3c8e8931ad41939fe5534087601f4363d748120278866b",
+                      "bytes":  34658
+                  },
+                  {
+                      "path":  "docs/guides/ru/README.md",
+                      "sha256":  "5f657dade7f077dedc2ed51ff6450dc05cbdd09ee0291afcd68fc26914a2b3c7",
+                      "bytes":  4413
+                  },
+                  {
+                      "path":  "docs/guides/typed-graph-api.md",
+                      "sha256":  "b1fae192853a9cbff011adc256766021385231f8cc0e41274026512f7c957f5f",
+                      "bytes":  19506
+                  },
+                  {
+                      "path":  "examples/developer_guide/README.md",
+                      "sha256":  "ed53ec86a5ee9f40db2a7a1093173d6c2e1c9d187fba5037fc30799de9b92642",
+                      "bytes":  17902
+                  },
+                  {
+                      "path":  "examples/developer_guide/coding_agent.cpp",
+                      "sha256":  "ca7f5d32cc79bf3a5a5f2bc22a19800fc56e1a12e24d67db0fe52fd4fd095728",
+                      "bytes":  17641
+                  },
+                  {
+                      "path":  "examples/developer_guide/durable_workflow.cpp",
+                      "sha256":  "aef17dda0df92327bcead3738bd93e31787fdd3117396c053f9224689e56bab4",
+                      "bytes":  7409
+                  },
+                  {
+                      "path":  "examples/developer_guide/fake_http.cpp",
+                      "sha256":  "8910ff87d92dee877ca55ed24273c899d2bc18e8b2c557d9bc5d7a34b49e68e8",
+                      "bytes":  4501
+                  },
+                  {
+                      "path":  "examples/developer_guide/graph_support.hpp",
+                      "sha256":  "468086f2793b87fca71d884886492c69a93da112010a6df6a064482e75903153",
+                      "bytes":  3441
+                  },
+                  {
+                      "path":  "examples/developer_guide/hello_graph.cpp",
+                      "sha256":  "3542338e69f2a6fc380abb8c88ad09621e4a40855c2496b488328b70d99395e5",
+                      "bytes":  3310
+                  },
+                  {
+                      "path":  "examples/developer_guide/hello_world.cpp",
+                      "sha256":  "e85a945f5726a78629732089086bbb37ec3b27d39e792fdc82fbe179554fd6d7",
+                      "bytes":  1954
+                  },
+                  {
+                      "path":  "examples/developer_guide/logical_time.cpp",
+                      "sha256":  "7b190b1567de69ea5705eef58e40571b42187488b28d8cf008eeae42cf0fd349",
+                      "bytes":  1148
+                  },
+                  {
+                      "path":  "examples/developer_guide/memory_maintenance.cpp",
+                      "sha256":  "00af8389af39656cfa543c0216daa96c9de3720ba4d3814f888fae58db511cfc",
+                      "bytes":  5579
+                  },
+                  {
+                      "path":  "examples/developer_guide/memory_recall.cpp",
+                      "sha256":  "d8f378ecabc1b2a74e3b0fab29929683fdd71c477413f4e40539c1b19b7d6229",
+                      "bytes":  4398
+                  },
+                  {
+                      "path":  "examples/developer_guide/observability.cpp",
+                      "sha256":  "8db5d0008de19dc846d645a77d1b13a6700a6ee9284befd01fd3dca6cb75c616",
+                      "bytes":  1830
+                  },
+                  {
+                      "path":  "examples/developer_guide/provider_support.hpp",
+                      "sha256":  "4904ea6b36dbd39c101f30540d2dcad3d63bc6cee42c7dd4916ed96711dac770",
+                      "bytes":  2616
+                  },
+                  {
+                      "path":  "examples/developer_guide/run_bonsai_coding_agent.py",
+                      "sha256":  "74c1f0648233f056e27863208042497df1afe0a65901f85ed6b45426dfbd9526",
+                      "bytes":  11941
+                  },
+                  {
+                      "path":  "examples/developer_guide/run_report.cpp",
+                      "sha256":  "e474ff9239559b95c7669ec41a880f89616f009ce7358ebb9a72269deac84bcf",
+                      "bytes":  1651
+                  },
+                  {
+                      "path":  "examples/developer_guide/snapshot_replay.cpp",
+                      "sha256":  "ad1ec843b09dd208e9aff0b67276059e7677e601f50b1aaa55a7bc8292a5de46",
+                      "bytes":  2665
+                  },
+                  {
+                      "path":  "examples/developer_guide/starter_components.cpp",
+                      "sha256":  "cd2854a9da37c77dd1d660f7001075803953997d83863383e0bfd45909660208",
+                      "bytes":  5946
+                  },
+                  {
+                      "path":  "examples/developer_guide/temperature.hpp",
+                      "sha256":  "bdea66e1f728ac101fe7e8cc01041076f6125e3f3edd125ce3d5337b3809edee",
+                      "bytes":  1304
+                  },
+                  {
+                      "path":  "examples/developer_guide/temperature_sensor.cpp",
+                      "sha256":  "6d438f953d129d16696f8de5a34b9aea8ad425a33eefbf1c7d96ce7f54ae5178",
+                      "bytes":  5014
+                  },
+                  {
+                      "path":  "examples/developer_guide/test_coding_agent_host.py",
+                      "sha256":  "83d9a60f53e87c811ee68b1ad027ac3c3f53218066089ae15fb156acc0fbca03",
+                      "bytes":  4492
+                  },
+                  {
+                      "path":  "examples/developer_guide/workflow_coordinator.cpp",
+                      "sha256":  "3088803d113f4b4e666b042b7b1c3c5b063fcc251108f87d05f74fc3f860f69a",
+                      "bytes":  3092
+                  },
+                  {
+                      "path":  "examples/developer_guide/workflow_definition_plan.cpp",
+                      "sha256":  "a5fd263404cc24d3154cf51b18fba156512b84b58984f4cf32b16221d0d1ce7d",
+                      "bytes":  1282
+                  },
+                  {
+                      "path":  "examples/developer_guide/workflow_support.hpp",
+                      "sha256":  "0d42f4c0ef52e2217d7e9528b7d8c9b5a1c7642ae8ce92141bb04b3d92b9c05d",
+                      "bytes":  4236
+                  },
+                  {
+                      "path":  "examples/embedded_graph_consumer/consumer_support.hpp",
+                      "sha256":  "65f6199f4c927867b5c33537661b69b9d9e7490e3edf39b62f06f538d060cb99",
+                      "bytes":  4895
+                  },
+                  {
+                      "path":  "examples/embedded_graph_consumer/main.cpp",
+                      "sha256":  "6b3d9919280829aabd25ab8a9e9f208e4ae96a3f33cac735c6de05bb74388612",
+                      "bytes":  2708
+                  },
+                  {
+                      "path":  "examples/embedded_graph_host/main.cpp",
+                      "sha256":  "40dc17205e4f2a723c231fc6636533fe4fc7172f1464342dfbc92c3d70b19696",
+                      "bytes":  3642
+                  },
+                  {
+                      "path":  "examples/mgc_integration_demo/main.cpp",
+                      "sha256":  "4b92573b99c716a59fb233c3e4d475653ccf1ab09bb0eec2cd8a4f0a5592c6c6",
+                      "bytes":  16488
+                  },
+                  {
+                      "path":  "examples/recorded_text_loop/main.cpp",
+                      "sha256":  "e3dfcb8c070b1a80bf799bad5aae16578a8640b80d474e04caca9ec394592302",
+                      "bytes":  39439
+                  },
+                  {
+                      "path":  "examples/standard_node_consumer/main.cpp",
+                      "sha256":  "76c2a1ddb5e7174aff1877ed6ca4d3bf75a04eafb4993c14ef7717bffd5d6306",
+                      "bytes":  5916
+                  },
+                  {
+                      "path":  "examples/static_dialogue_replay/main.cpp",
+                      "sha256":  "fb25623d8fb525e81de4bd160ab71aa2ffb7da2b711bafe0a5c93b30b5d68051",
+                      "bytes":  2790
+                  },
+                  {
+                      "path":  "examples/static_dialogue_replay/scenario.hpp",
+                      "sha256":  "00aaede606a87c3d245b03d055b81bee03f979048801a7befcf87e24f0bc3496",
+                      "bytes":  13342
+                  },
+                  {
+                      "path":  "src/adelia.hpp",
+                      "sha256":  "61e4dfaf338cd32d30a1ed8dfea90754649fe6d5491bff1717b62f1cde3e776d",
+                      "bytes":  475
+                  },
+                  {
+                      "path":  "src/adelia/GraphBuilder.cpp",
+                      "sha256":  "7e1751f978e5e11a9058f35900ba60cd53bcf7c09c7518e5c5eedd338af25933",
+                      "bytes":  7753
+                  },
+                  {
+                      "path":  "src/adelia/GraphBuilder.hpp",
+                      "sha256":  "2e335101fdba87742e10d675bc0feb7f9d6bc6a7fabced3f6ee5313fc4442cda",
+                      "bytes":  9903
+                  },
+                  {
+                      "path":  "src/adelia/agent.hpp",
+                      "sha256":  "2b74742989e567e13d6e651ed7ae8c94b7fc1458015977abaa0bbbd70e10c9c0",
+                      "bytes":  107
+                  },
+                  {
+                      "path":  "src/adelia/agent/AgentFacadeNode.cpp",
+                      "sha256":  "78de365d09e3a49ab71c388b7c0338557a25876db4a0fb9f0d06a2a4ce3ec669",
+                      "bytes":  1777
+                  },
+                  {
+                      "path":  "src/adelia/agent/AgentFacadeNode.hpp",
+                      "sha256":  "01341d7631a7a7da18f13c098bb154390f9234ec3838f281f0ffdfda4a9b3d8d",
+                      "bytes":  1307
+                  },
+                  {
+                      "path":  "src/adelia/agent/memory.cpp",
+                      "sha256":  "7690ab8a6f4118e3c10ecfed277811e7f3e9e216ee88cbe7699c9700a90d4d6c",
+                      "bytes":  3306
+                  },
+                  {
+                      "path":  "src/adelia/agent/memory.hpp",
+                      "sha256":  "7a2100bf74aa85c8bdb17f6e06a70a9c8facbbfd54f549dbec15bb0cc1561b5d",
+                      "bytes":  3435
+                  },
+                  {
+                      "path":  "src/adelia/agent/types.hpp",
+                      "sha256":  "5b7fab80e060322defa5bd7e6493b76ef128e902f0044853f7d1e71e0982cf33",
+                      "bytes":  1192
+                  },
+                  {
+                      "path":  "src/adelia/authority.hpp",
+                      "sha256":  "f6d8ddb0369892ab12bdec0d8328c0b8142542935ae60fc488520fe78b241215",
+                      "bytes":  160
+                  },
+                  {
+                      "path":  "src/adelia/authority/AuthorityLedger.cpp",
+                      "sha256":  "01fb2120ecd6a06614fd45a3ca779e0edf30fe50bb5efb728c14d8caac44ac32",
+                      "bytes":  14876
+                  },
+                  {
+                      "path":  "src/adelia/authority/AuthorityLedger.hpp",
+                      "sha256":  "6d538ff081dacc1d64be15868317477cc7104ec85cccf203fe7810ac2f620b5b",
+                      "bytes":  2983
+                  },
+                  {
+                      "path":  "src/adelia/authority/PartitionSimulator.cpp",
+                      "sha256":  "24c7df9cbb05ae481defe082f34c29b8d1cd07d1fad037b5970736af1812ceef",
+                      "bytes":  8179
+                  },
+                  {
+                      "path":  "src/adelia/authority/PartitionSimulator.hpp",
+                      "sha256":  "53285085e6243a089920e3d524230bac1fef0297e7c51153497165c895b56ae9",
+                      "bytes":  4757
+                  },
+                  {
+                      "path":  "src/adelia/authority/detail/canonical_profiles.cpp",
+                      "sha256":  "b44c481298ed140d26af29aadecdc5efa3ff596e5e15befce580f65ad9da0e35",
+                      "bytes":  11435
+                  },
+                  {
+                      "path":  "src/adelia/authority/detail/canonical_profiles.hpp",
+                      "sha256":  "d18b3a9ad4532bd4f8e05b78e74457466816867a6cfc8a0ce9a5a37f7e7ccd5d",
+                      "bytes":  869
+                  },
+                  {
+                      "path":  "src/adelia/authority/time.hpp",
+                      "sha256":  "8c7a3819d3d2911b1ab8f678df5ae271916209a3d6891e5020ea80367cf524f1",
+                      "bytes":  1511
+                  },
+                  {
+                      "path":  "src/adelia/authority/types.hpp",
+                      "sha256":  "66f0fcaa7a52fd2e51d469a95a2531da31d7b42ea097f9784ab91fd0c03a5539",
+                      "bytes":  12686
+                  },
+                  {
+                      "path":  "src/adelia/core.hpp",
+                      "sha256":  "c90b8ab3409122f46a5ade48f997bbc8a0ac8eddaa5eab695501439ccb71f72c",
+                      "bytes":  232
+                  },
+                  {
+                      "path":  "src/adelia/core/budget.hpp",
+                      "sha256":  "553e2eddbee33bc271827bc63a6f6d8214ba2ed5dbb6feab2b88e5eb298da38a",
+                      "bytes":  1782
+                  },
+                  {
+                      "path":  "src/adelia/core/detail/canonical_bytes.hpp",
+                      "sha256":  "56824db9b59ee1fe32238b728dca47caf2219f911a19996e4a71a1afec289cc6",
+                      "bytes":  1495
+                  },
+                  {
+                      "path":  "src/adelia/core/detail/sha256.hpp",
+                      "sha256":  "31066136303043b45fce1402b3b52bd4caa975d96a24cab2731fb991e779e661",
+                      "bytes":  4437
+                  },
+                  {
+                      "path":  "src/adelia/core/digest.cpp",
+                      "sha256":  "7b919b07d28221bb757d1693cdfb770ee47dcbe2aa27d2915af6567499f132fb",
+                      "bytes":  879
+                  },
+                  {
+                      "path":  "src/adelia/core/digest.hpp",
+                      "sha256":  "ad04708c7bc7138e04da4fe772740fa8dcb5804b9275e7cc90bfdf7954462686",
+                      "bytes":  1762
+                  },
+                  {
+                      "path":  "src/adelia/core/graph.cpp",
+                      "sha256":  "5ef0ce010898e66649778a03fd877e8a5eb8f0f8bc06428b9b9c6b7c6c1c90f8",
+                      "bytes":  15983
+                  },
+                  {
+                      "path":  "src/adelia/core/graph.hpp",
+                      "sha256":  "4e40fe1ed1483835d3fd239acbd4923fbea3de769f8d46de4ccc79e0bd171058",
+                      "bytes":  5309
+                  },
+                  {
+                      "path":  "src/adelia/core/ids.hpp",
+                      "sha256":  "b129c433e116fb4888d1f3d187d211ca5b8806fc38bad0d36806533759db22a3",
+                      "bytes":  3367
+                  },
+                  {
+                      "path":  "src/adelia/core/payload.hpp",
+                      "sha256":  "12e63c72c9db9c27df9a5b39ec722da5da0db2d62b79ded94c3b8cce979d20c7",
+                      "bytes":  1303
+                  },
+                  {
+                      "path":  "src/adelia/core/result.hpp",
+                      "sha256":  "92efad6c353ae2e625e1e1ff2045aa12fe1dd7f0784421b66f1e87ab212c1d57",
+                      "bytes":  7362
+                  },
+                  {
+                      "path":  "src/adelia/core/runtime_event.hpp",
+                      "sha256":  "c1cf5adcab9e32e5b7fc61d724e3c6c353cb07a7e5dc8f06f9eaad49a09e1034",
+                      "bytes":  3403
+                  },
+                  {
+                      "path":  "src/adelia/core/signal.hpp",
+                      "sha256":  "2b12e5b252e000a94cc26cbdc20d9cb08c3acbe4818bdba7b2c42cafd60dcc0e",
+                      "bytes":  1741
+                  },
+                  {
+                      "path":  "src/adelia/core/time.cpp",
+                      "sha256":  "4cf59af31d435e106a8684eefca742b93c75bf7f755c54e747107394969ad770",
+                      "bytes":  277
+                  },
+                  {
+                      "path":  "src/adelia/core/time.hpp",
+                      "sha256":  "18b7c32c7420a37bb6dc0c1ec762835f9068f6344f63e19b88c838b46708c8b5",
+                      "bytes":  3472
+                  },
+                  {
+                      "path":  "src/adelia/durable.hpp",
+                      "sha256":  "f32150a19417a6bb101b22997841def091aadb9e893b2ab48843ac78ea61d526",
+                      "bytes":  327
+                  },
+                  {
+                      "path":  "src/adelia/durable/file_store.cpp",
+                      "sha256":  "f7deccd19687de18ee72a928a4aab7a875a6c23e7c21715a7ed4fa429ee8b171",
+                      "bytes":  36325
+                  },
+                  {
+                      "path":  "src/adelia/durable/file_store.hpp",
+                      "sha256":  "15d1ebb1cce0d329fc8b34825862dbd93604801e5767362fb4322064cdb73c7e",
+                      "bytes":  7559
+                  },
+                  {
+                      "path":  "src/adelia/durable/file_store_test_support.hpp",
+                      "sha256":  "6c1e8dbea6522528af301451f81f6b40739546df71ff9a73711070ac33c74ff6",
+                      "bytes":  3384
+                  },
+                  {
+                      "path":  "src/adelia/durable/protocol.cpp",
+                      "sha256":  "8a8ccbacab5c5cec8effa9de719abd4dc857bfd82b9e75da56db169996b1f95f",
+                      "bytes":  21775
+                  },
+                  {
+                      "path":  "src/adelia/durable/protocol.hpp",
+                      "sha256":  "8dd9550f59477194358dbc7642cbd0faa059664120f7d3c7e076791df9925ef5",
+                      "bytes":  15268
+                  },
+                  {
+                      "path":  "src/adelia/embedded_host.cpp",
+                      "sha256":  "007da6bfc1ce2022124dfa483613ca1b79b75f52e4a08f520373571a9cbf6628",
+                      "bytes":  33170
+                  },
+                  {
+                      "path":  "src/adelia/embedded_host.hpp",
+                      "sha256":  "185298b6998fefa3541c60b0c80436e95cc1735576d63667de60dfd09c9e09a9",
+                      "bytes":  11875
+                  },
+                  {
+                      "path":  "src/adelia/graph_config.cpp",
+                      "sha256":  "f92ac15360130802a09c288cd88f5ba1026656f9d5ff43a6861073177b1fdf57",
+                      "bytes":  57186
+                  },
+                  {
+                      "path":  "src/adelia/graph_config.hpp",
+                      "sha256":  "2928a7a5ba493ff70c9eec45aed1adca1c30841a7704a718055892fbc1ee2c2e",
+                      "bytes":  9111
+                  },
+                  {
+                      "path":  "src/adelia/integration.hpp",
+                      "sha256":  "77fea729394a5e51a51861621b2e984674e4266386dfb89c4f57ff60e149514a",
+                      "bytes":  107
+                  },
+                  {
+                      "path":  "src/adelia/integration/BoundedWorkflowSession.cpp",
+                      "sha256":  "a6639da08b9d258891508793b22bf5c1ab9bde5561bcc1a42890cebe5ad17ef1",
+                      "bytes":  46328
+                  },
+                  {
+                      "path":  "src/adelia/integration/BoundedWorkflowSession.hpp",
+                      "sha256":  "16c853b4ff87ab9cd4d1edbe2f5d591ff7c392366dcfadbd02fdd28765cc93b9",
+                      "bytes":  7300
+                  },
+                  {
+                      "path":  "src/adelia/integration/ProviderAttempt.cpp",
+                      "sha256":  "0efdbc94768c8ed87a2b5c5242b804e635b88ed6cc95def1c4df114eb782fed3",
+                      "bytes":  14393
+                  },
+                  {
+                      "path":  "src/adelia/integration/ProviderAttempt.hpp",
+                      "sha256":  "d9093b58cb252e65878ba3b1b4dee8b6257221ae78b8c59248c2f1b2135d1acf",
+                      "bytes":  10829
+                  },
+                  {
+                      "path":  "src/adelia/integration/session_test_support.hpp",
+                      "sha256":  "0f931fec4ac043b45b324922456a60319921f83c05b2676f67c3813740629f94",
+                      "bytes":  756
+                  },
+                  {
+                      "path":  "src/adelia/observability.cpp",
+                      "sha256":  "3889512a42624ea3a66b3b01d6c04a2408bd1ec7900168c178e49d305cbdce8c",
+                      "bytes":  19633
+                  },
+                  {
+                      "path":  "src/adelia/observability.hpp",
+                      "sha256":  "eae54f44a10b4bc71d4166a407b44cad3905382cc50b725599e51439fd295f7e",
+                      "bytes":  3985
+                  },
+                  {
+                      "path":  "src/adelia/runtime.hpp",
+                      "sha256":  "d50cdf217dcde36fcf7c1c5e33582bc58a114c1c1d1acacee676cf4b37f95df3",
+                      "bytes":  265
+                  },
+                  {
+                      "path":  "src/adelia/runtime/DeterministicRuntime.cpp",
+                      "sha256":  "05b5c394ac37478948ebd13790d8898ec9fb6fc5b4b0bdd85a7e5b9e210bf000",
+                      "bytes":  122226
+                  },
+                  {
+                      "path":  "src/adelia/runtime/DeterministicRuntime.hpp",
+                      "sha256":  "46c7ac2ecee71f2658bd6ec0405eb8bb651f30e07b3335961ed2d7a752f9e32f",
+                      "bytes":  20359
+                  },
+                  {
+                      "path":  "src/adelia/runtime/action_intent.cpp",
+                      "sha256":  "e8e8012a5361324e3764dcf53bff33856b9d83f5f88288e6cceb29993908e528",
+                      "bytes":  1512
+                  },
+                  {
+                      "path":  "src/adelia/runtime/action_intent.hpp",
+                      "sha256":  "a05b40f66338dc0cdcde45972ce33437c2c267c4efe1274dc55bd5df902a6b82",
+                      "bytes":  1612
+                  },
+                  {
+                      "path":  "src/adelia/runtime/checkpoint_codec.cpp",
+                      "sha256":  "d3e1c06ec4a7736b5fec98384017dbf4880136ecc0ca568a376a84c10002477f",
+                      "bytes":  10628
+                  },
+                  {
+                      "path":  "src/adelia/runtime/checkpoint_codec.hpp",
+                      "sha256":  "87a2776845dff9248b88ca2fe69f63d0dc84e0879e4a528626f157adb8bb8bd2",
+                      "bytes":  2039
+                  },
+                  {
+                      "path":  "src/adelia/runtime/detail/canonical_profiles.hpp",
+                      "sha256":  "49148e0e0826cd2a3436efe4356e35f702026ff4c0d6794fb4fd149db720e51a",
+                      "bytes":  1289
+                  },
+                  {
+                      "path":  "src/adelia/runtime/journal.hpp",
+                      "sha256":  "210e6815775179122e598971eca9b0e5c8a1a576eb1f34c22ae13303bb880541",
+                      "bytes":  3310
+                  },
+                  {
+                      "path":  "src/adelia/runtime/node.hpp",
+                      "sha256":  "6410fdf479ede5f869697b186e55b1e9c6c9796554240fdfad9aa30a03799484",
+                      "bytes":  4492
+                  },
+                  {
+                      "path":  "src/adelia/runtime/reconstruction.hpp",
+                      "sha256":  "b92111ef59c20fcf9cee88f7cfa9b6a506769be9d73198000c69c1b1c5d1e624",
+                      "bytes":  3053
+                  },
+                  {
+                      "path":  "src/adelia/runtime/snapshot.hpp",
+                      "sha256":  "aa348672182ac077b641eeccfa86e90bf2a793104ce58a153812db14980a8535",
+                      "bytes":  1479
+                  },
+                  {
+                      "path":  "src/adelia/standard_nodes.cpp",
+                      "sha256":  "860b10acbe4486ca88b2eae867702091dd97a9cb8a82ce52989d10f18b9bb669",
+                      "bytes":  12056
+                  },
+                  {
+                      "path":  "src/adelia/standard_nodes.hpp",
+                      "sha256":  "6b390218f95c26aefb41beda7350eb26d4d180ef2af72b79f56752401d0837ea",
+                      "bytes":  5026
+                  },
+                  {
+                      "path":  "src/adelia/starter_nodes.cpp",
+                      "sha256":  "d27255c9a9116d8e895b4992d51ce5972eaa1d95057ab0eb1edb314cde1125a0",
+                      "bytes":  14754
+                  },
+                  {
+                      "path":  "src/adelia/starter_nodes.hpp",
+                      "sha256":  "7bcdc8ab18c369f903590c95bd99cb4b6b38f268974c1bf48398fe9ad56ba01b",
+                      "bytes":  12842
+                  },
+                  {
+                      "path":  "src/adelia/typed_nodes.hpp",
+                      "sha256":  "f23b9cd3d184fdad5cdc55b23496309aac8b838c7ca3dbcc9fe7a1583fbd534f",
+                      "bytes":  17820
+                  },
+                  {
+                      "path":  "src/adelia/workflow.hpp",
+                      "sha256":  "7a957686951ce5779ab777d5909ae70cd1561c897727f9864aa50e048ab2e5af",
+                      "bytes":  148
+                  },
+                  {
+                      "path":  "src/adelia/workflow/checkpoint_codec.cpp",
+                      "sha256":  "90972a7530f0de63c06a7324246b56f19facd5a98de155aa6e8c6eaca9f1f4fd",
+                      "bytes":  22920
+                  },
+                  {
+                      "path":  "src/adelia/workflow/checkpoint_codec.hpp",
+                      "sha256":  "731804d85cea6ce877c4a7bdff09061a2b54b71c6f7dbae18662147cb07f9027",
+                      "bytes":  1413
+                  },
+                  {
+                      "path":  "src/adelia/workflow/checkpoint_limits.hpp",
+                      "sha256":  "2c927bcfc39362cff01164d84bb9c78c4ae19fb72b2f69a15baa604e16557971",
+                      "bytes":  1175
+                  },
+                  {
+                      "path":  "src/adelia/workflow/coordinator.cpp",
+                      "sha256":  "d8ffa998212b68fac2184638531f25ad4da6d3ce5d2aebc8db4eccd4254bd102",
+                      "bytes":  80778
+                  },
+                  {
+                      "path":  "src/adelia/workflow/coordinator.hpp",
+                      "sha256":  "a388f65f5a53d48cbecd00dcb9026eec79ccb8540606f508c62a0ee0de38d6a4",
+                      "bytes":  20380
+                  },
+                  {
+                      "path":  "src/adelia/workflow/detail/diagnostic_mapping.hpp",
+                      "sha256":  "f8115212adfcdd6de107984e161655ed7f3318e22f485af3cc15bfdd170c17d5",
+                      "bytes":  277
+                  },
+                  {
+                      "path":  "src/adelia/workflow/ir.cpp",
+                      "sha256":  "d4584de73058d121a74482cac038d662ce2320ff60b2fa6172f0355ea4241b42",
+                      "bytes":  59112
+                  },
+                  {
+                      "path":  "src/adelia/workflow/ir.hpp",
+                      "sha256":  "8697ae66a4d5150a16f808fd54439748e0eb0b5d61ea463073d5c4060ce945a6",
+                      "bytes":  18606
+                  },
+                  {
+                      "path":  "src/adelia/workflow/join.cpp",
+                      "sha256":  "b79a600983fcf62387f475371ef1be3c283facfcf65ac8164612079e13dfcfcb",
+                      "bytes":  6583
+                  },
+                  {
+                      "path":  "src/adelia/workflow/join.hpp",
+                      "sha256":  "91f4ddf9004580abc1e862d1e2a566eeb0303579ad9a83d47a1392eba497772f",
+                      "bytes":  5216
+                  },
+                  {
+                      "path":  "tests/support/test.hpp",
+                      "sha256":  "5f7aaf97e0d052c481bbc92bcc7adf3c2fdf6aa05e3fdb1f85e8d3e6cc4de145",
+                      "bytes":  2372
+                  },
+                  {
+                      "path":  "tests/unit/a8_coordinator_tests.cpp",
+                      "sha256":  "07d78e2312ffbc50d3fc848b7f799c3e345e2272830d7064e027a818e9094cd5",
+                      "bytes":  90435
+                  },
+                  {
+                      "path":  "tests/unit/a8_join_tests.cpp",
+                      "sha256":  "ca35fc5d18307e4d01a71b558be20a861ef2af65867d928b63b3e0d7720a16d8",
+                      "bytes":  8010
+                  },
+                  {
+                      "path":  "tests/unit/agent_tests.cpp",
+                      "sha256":  "b678c8f9495ae178fcce809ef5999eba25a33d0a96d6728bae7584a5a1f38ae7",
+                      "bytes":  6144
+                  },
+                  {
+                      "path":  "tests/unit/authority_tests.cpp",
+                      "sha256":  "8f4b15b2d7a57d52844a0681d426e06a78f71002b6b4d1f9eade9113cc6c1646",
+                      "bytes":  22157
+                  },
+                  {
+                      "path":  "tests/unit/core_tests.cpp",
+                      "sha256":  "9c33d5f8251bb6ff8b37f45f3cd9ebd9da5b56a303b4d1586370880d921ca9ab",
+                      "bytes":  21101
+                  },
+                  {
+                      "path":  "tests/unit/d1_durable_protocol_tests.cpp",
+                      "sha256":  "f09421c4ee66a8f00576a6b1b60b10743986963b60b5ac0b273c28addcceffc8",
+                      "bytes":  20967
+                  },
+                  {
+                      "path":  "tests/unit/d1_file_store_tests.cpp",
+                      "sha256":  "b9c6937bc30f9047ab5afd4a0071efd44442623038a2afd4ddf0d6c8a578881c",
+                      "bytes":  37774
+                  },
+                  {
+                      "path":  "tests/unit/d1_publication_exception_tests.cpp",
+                      "sha256":  "a9a6ca4243a441c3368601e39242e5e3213ae57e6f90af6738c26c99cd8c698c",
+                      "bytes":  19815
+                  },
+                  {
+                      "path":  "tests/unit/durable_workflow_tests.cpp",
+                      "sha256":  "8b85c60db38cba65f24d618e3e0214e867a4ed44e49d33a7981c490918307e7e",
+                      "bytes":  42561
+                  },
+                  {
+                      "path":  "tests/unit/embedded_host_tests.cpp",
+                      "sha256":  "c19f99b79e0cdec432cd9a7054994dff31dbe70a23136437b85bd229ddcce2f7",
+                      "bytes":  60009
+                  },
+                  {
+                      "path":  "tests/unit/fixed_workflow_recovery_tests.cpp",
+                      "sha256":  "5c5f2ca07fdece6831b6e323088d5c18ed19916fc9741db632bcee601761703c",
+                      "bytes":  22464
+                  },
+                  {
+                      "path":  "tests/unit/graph_builder_tests.cpp",
+                      "sha256":  "f8cb751e3bb4b9329cb5cb983d5ffd1b2799e9ecf8289ea2a4788d4cf41a4ff6",
+                      "bytes":  20078
+                  },
+                  {
+                      "path":  "tests/unit/graph_config_tests.cpp",
+                      "sha256":  "dcbaea25acf717521dc08c3c74679f2eee95162af108ead8ba47253c15e516e6",
+                      "bytes":  18598
+                  },
+                  {
+                      "path":  "tests/unit/observability_tests.cpp",
+                      "sha256":  "1ae8a335da8b73560e1515e3d8c7f3c81916d2c78f74b772a80dc49d82a23e28",
+                      "bytes":  7494
+                  },
+                  {
+                      "path":  "tests/unit/port_emission_tests.cpp",
+                      "sha256":  "d85875291a0fe5c99b0907094b0de3d2d7cb090a6634de5a57d135cfdeb6954c",
+                      "bytes":  15470
+                  },
+                  {
+                      "path":  "tests/unit/provider_attempt_tests.cpp",
+                      "sha256":  "9a2407eda99e765a013a4e72859ed8c179be83d80d43cd565e0e4270fbf27032",
+                      "bytes":  23758
+                  },
+                  {
+                      "path":  "tests/unit/runtime_checkpoint_tests.cpp",
+                      "sha256":  "4ff84baa7627cca3576fe6666c1efb2d09feece88cc9a87300fd802d60fea991",
+                      "bytes":  6210
+                  },
+                  {
+                      "path":  "tests/unit/runtime_reports_tests.cpp",
+                      "sha256":  "dcf8b32ac6e52edf8f8a5cf4445c35a5f87182edfb10edf81c15a71bbd6a65c9",
+                      "bytes":  13984
+                  },
+                  {
+                      "path":  "tests/unit/runtime_tests.cpp",
+                      "sha256":  "0ee60ea7d206b10e042eb5cf54f41cd9770a5d42f6043b01d781150c41555e78",
+                      "bytes":  138276
+                  },
+                  {
+                      "path":  "tests/unit/standard_nodes_tests.cpp",
+                      "sha256":  "99232c6ec09caaa1d0dc580c381e7d2fbf98c539876e9eaa1dd293005152799a",
+                      "bytes":  9285
+                  },
+                  {
+                      "path":  "tests/unit/starter_nodes_tests.cpp",
+                      "sha256":  "454e331201bbeaf8ab2e84d7ce070857a8035084c18723eaf68331fbb2bb155b",
+                      "bytes":  15591
+                  },
+                  {
+                      "path":  "tests/unit/typed_nodes_tests.cpp",
+                      "sha256":  "c0f2ad269b415d242e3c05f9c5a326ddbff76920f9bd75557917a2f2f63d8e58",
+                      "bytes":  42977
+                  },
+                  {
+                      "path":  "tests/unit/value_assignment_tests.cpp",
+                      "sha256":  "b9a1278375119d357c11cb404da528781d2af361d609a32bc03c66115ae27118",
+                      "bytes":  14963
+                  },
+                  {
+                      "path":  "tests/unit/workflow_ir_tests.cpp",
+                      "sha256":  "2aaf348e46fbd7143127fa73e78fb8f20955f4d8528de1acbfdafc22852ec8bd",
+                      "bytes":  26942
+                  }
+              ]
+}

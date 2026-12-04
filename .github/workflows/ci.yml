@@ -1,0 +1,24 @@
+name: public-sdk
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Configure
+        run: cmake -S . -B .build/public-sdk -DADELIA_BUILD_TESTS=ON -DADELIA_BUILD_EXAMPLES=ON -DADELIA_WARNINGS_AS_ERRORS=ON
+      - name: Build
+        run: cmake --build .build/public-sdk --config Release --parallel
+      - name: Test
+        run: ctest --test-dir .build/public-sdk -C Release --output-on-failure

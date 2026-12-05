@@ -1,5 +1,9 @@
 # ADELIA C++ SDK
 
+<p align="center">
+  <img src="docs/adelia-logo.png" alt="ADELIA" width="640">
+</p>
+
 ADELIA is an embeddable C++17 library for typed graphs and deterministic local execution. Build computational and agent systems from components with their own state, explicit connections and inspectable event history.
 
 Language: **EN** · [RU](README-RU.md)

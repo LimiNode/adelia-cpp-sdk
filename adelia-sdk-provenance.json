@@ -1,15 +1,15 @@
 {
     "schema_version":  1,
     "manifest_path":  "adelia-sdk-provenance.json",
-    "source_commit":  "8ba2f57380dd71e4b646a1f63a438872dcba40ba",
-    "source_tree":  "381a0af48d7d1f79d54759f925af33e29fd0a78d",
+    "source_commit":  "2550d62df92da39b39b18dfee761b5d4734c897a",
+    "source_tree":  "184b2f812bdf0782cb62c6092e2f0d1700859efa",
     "profile_id":  "adelia-public-sdk-coding-agent-v1",
-    "profile_sha256":  "dfbb622052cc50a88d606633b59e0a72e10d15c6c04c6acb4123a8403d1ef800",
+    "profile_sha256":  "2f7edd339fb1d43822afa6a412d5be7041773c406e2aea8c818a866c3301aa59",
     "exporter_sha256":  "3154eceaa0f9913effb5055a6abd7c7ffdf7381d8fa5eaef3ef7491ca5a54a20",
     "exporter_revision":  "397a012376ab3b04eee096e9417f0de7aa500ef4",
     "exporter_git_blob":  "b422b2115f3dd1764b39f6e3f9f26ab8be756695",
-    "file_count":  179,
-    "tree_digest":  "46a52e0d9c8c4fe1a31728ef7194f47ed3755f54e4f55745edaa87a662b78f0f",
+    "file_count":  180,
+    "tree_digest":  "2c62b17a31fcee6990db1621b08517264af35663aa92485bf7e3fe1b7d13a48d",
     "files":  [
                   {
                       "path":  ".github/workflows/ci.yml",
@@ -28,13 +28,13 @@
                   },
                   {
                       "path":  "README-RU.md",
-                      "sha256":  "4b11a074e57f8ec52bbfa03c20cecf1fb1bfbcf3cf0373447ceb19f8b62c707f",
-                      "bytes":  90708
+                      "sha256":  "1210610e6c281589e640941ea7b547472dd501f0934dc569be1c694d0ac07a16",
+                      "bytes":  90793
                   },
                   {
                       "path":  "README.md",
-                      "sha256":  "abf67c8f782c0e38f7007e7dd9da85d105fa3ac8abb362a1e71963f9e133af54",
-                      "bytes":  55646
+                      "sha256":  "ee4f56faa81c88ad79a85fc18c14739c9f47ed2e3e56ff88561308f2d535d4d7",
+                      "bytes":  55731
                   },
                   {
                       "path":  "THIRD_PARTY_NOTICES.md",
@@ -130,6 +130,11 @@
                       "path":  "docs/STARTER_COMPONENTS.md",
                       "sha256":  "030b38c75c2b5266aceaecfcdcd9550dcb2508bdd6eba0f86259eeaf14f7c448",
                       "bytes":  7061
+                  },
+                  {
+                      "path":  "docs/adelia-logo.png",
+                      "sha256":  "0d095ba8e99b10dc4660e617501c5c5cae92dd234530307ef567fe844577b713",
+                      "bytes":  418886
                   },
                   {
                       "path":  "docs/guides/en/01-introduction.md",
